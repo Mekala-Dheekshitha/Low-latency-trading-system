@@ -178,7 +178,3 @@ Potential areas for further development include:
 The objective of this project is to explore the design and implementation of a modular trading system while gaining practical experience with C++, backend architecture, order processing, and real-time communication.
 
 ---
-
-**Developed by Mekala Dheekshitha**
-
-[GitHub Repository](https://github.com/Mekala-Dheekshitha/Low-latency-trading-system)
